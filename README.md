@@ -68,54 +68,37 @@ StockRec/
 1. Clone the repository:
    ```bash
    git clone https://github.com/UdayShankarY/StockRec.git
-2.Navigate to the project directory:
+2. Navigate to the project directory:
+   cd StockRec
 
-cd StockRec
-
-
-3.Install required dependencies:
-
-pip install -r requirements.txt
-
-
-4.Run the application:
-
-python main.py
+3. Install required dependencies:
+   pip install -r requirements.txt
+   
+5. Run the application:
+   python main.py
 
 📊 Dataset
 
 Historical stock price data collected in CSV format
-
 Includes multiple stocks from the Indian stock market
-
 Data used for training, testing, and prediction
 
 📈 Results
-
 XGBoost model achieved ~81% accuracy
-
 Outperformed Linear Regression and Random Forest
-
 Provided consistent Buy / Sell / Hold recommendations
 
 🔮 Future Enhancements
-
 Real-time stock price integration
-
-Web or mobile application interface
-
+Web interface
 Advanced sentiment analysis using news APIs
-
 Risk analysis and portfolio suggestions
-
 Improved accuracy with deep learning models
 
 👨‍💻 Author
-
 Uday Shankar
 Aspiring Software Developer | Machine Learning Enthusiast
 
 📄 Disclaimer
-
 This project is created for educational purposes only.
 The predictions should not be considered financial advi
